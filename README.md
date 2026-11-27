@@ -1,7 +1,6 @@
 # prompt-regression
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-prompt-regression)](https://pypi.org/project/trysac-prompt-regression/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-prompt-regression)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u033-prompt-regression/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u033-prompt-regression/actions/workflows/ci.yml)
 
 Compare recorded outputs of two prompt versions over the same dataset and report unchanged, changed, improved, regressed, added and removed cases
@@ -12,10 +11,12 @@ When a prompt changes, reviewers need to see which dataset cases now answer diff
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-prompt-regression
+pip install "git+https://github.com/Trysac/u033-prompt-regression"
 # or
-uv add trysac-prompt-regression
+uv add "git+https://github.com/Trysac/u033-prompt-regression"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
