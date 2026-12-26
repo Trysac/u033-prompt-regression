@@ -18,7 +18,7 @@
 - Resource use below the limits: a file of up to 50 MB is read and held in memory as dictionaries; the library does not stream results.
 - Diff size: diffs are shown in full up to 100,000 characters per output and truncated only in rendering by `max_diff_lines`.
 - Content of the reports: the library does not redact sensitive text present in recorded outputs.
-- Supply chain: the package has no runtime dependencies, but the development tools and CI actions are not audited by this project beyond Dependabot updates.
+- Supply chain: the package has no runtime dependencies, but the development tools and CI actions are not audited by this project.
 
 ## Publishing
 
